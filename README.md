@@ -1,11 +1,15 @@
-# Zippto Night Owl dataset (v1.1)
+# Zippto Night Owl: should night delivery continue?
 
-India AI Open, Round 2, Data Analyst (Build).
+**Answer:** not in its current form. Night loses Rs 21.52 per order; free delivery lowers margin and its lift fades to zero by week 8.
 
-- `orders.csv`: about 340,000 raw order rows over 16 weeks (from 3 August 2026), with promo codes, delivery fees, promised and delivered minutes, refunds (negative rows, status REFUNDED) and real-world mess: duplicates, city spellings, UTC and IST timestamps mixed (`source_system`), test orders.
-- `customers.csv`, `stores.csv`, `riders.csv`: dimensions.
-- `experiment_assignment.csv`: each customer's group (`free_delivery` or `control`) for the night free-delivery experiment.
-- `cost_sheet.json`, `cost_rider_by_hour.csv`: margin, packaging, night store and rider costs.
-- `questions.md`: the 12 business questions and the definitions to use.
+- Report and CFO memo: [outputs/report.pdf](outputs/report.pdf)
+- Answer table with queries: [outputs/answers.md](outputs/answers.md)
+- Live dashboard: ADD_STREAMLIT_LINK
 
-v1.1 adds `questions.md` and this README. The data files are unchanged from v1.
+## Reproduce
+1. `pip install -r requirements.txt`
+2. Unzip the contest dataset into `data/raw/`
+3. `python run.py && python analysis.py && python report.py && python crosscheck.py`
+4. `streamlit run app.py`
+
+`sql/` cleaning and 12 questions · `analysis.py` economics, experiment, forecast · `app.py` dashboard
