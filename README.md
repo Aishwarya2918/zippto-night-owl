@@ -4,7 +4,7 @@
 
 - Report and CFO memo: [outputs/report.pdf](outputs/report.pdf)
 - Answer table with queries: [outputs/answers.md](outputs/answers.md)
-- Live dashboard: ADD_STREAMLIT_LINK
+- Live dashboard: https://zippto-night-owl-curenyfhdrwjpv2jrufmdu.streamlit.app/
 
 ## Reproduce
 1. `pip install -r requirements.txt`
