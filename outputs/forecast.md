@@ -1,0 +1,1 @@
+Backtest MAPE on last 14 days: 2.8%. Forecast 4-week total: 14208. Assumes no trend, holiday or price change.
